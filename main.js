@@ -1,7 +1,7 @@
 async function Search(Word) {
     Word = Word.toLowerCase();
 
-    Response = await fetch("https://lang.bloxxer.dev/api/getTranslation.js?t="Date.now();
+    Response = await fetch("https://lang.bloxxer.dev/api/getTranslation.js?t="Date.now());
     Response = await Response.json();
 
     console.log(Response);

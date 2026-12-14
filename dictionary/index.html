@@ -6,6 +6,8 @@
     <link href="/styles.css" rel="stylesheet">
     <script>
         async function Load() {
+
+            document.body.innerHtml = ""
             
             let Words = await fetch("/api/getTranslation.js?t="+Date.now())
             Words = await Words.json();

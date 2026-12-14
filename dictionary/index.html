@@ -7,7 +7,7 @@
     <script>
         async function Load() {
             
-            let Words = await fetch("/api/getTranslation.js")
+            let Words = await fetch("/api/getTranslation.js?t="+Date.now())
             Words = await Words.json();
             Words.forEach(element => {
                 let item = document.createElement("p")
@@ -15,7 +15,9 @@
                 document.body.appendChild(item)
             });
         } 
-        Load();
+        setInterval(function(){
+            Load();
+        }, 1000)
     </script>
     <title>lang dict</title>
 </head>
